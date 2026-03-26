@@ -1,0 +1,15 @@
+
+    
+<launch>
+    <!-- 启动底层语音识别节点 -->
+    <node pkg="voice" type="new_yuyin_recognizer" name="yuyin_recognizer" output="screen"/>
+
+    <!-- 启动对话管理节点 -->
+    <node pkg="voice" type="new_name_dialogue_manager" name="name_dialogue_manager" output="screen"/>
+
+    <!-- 将文本转为语音的TTS节点-->
+    <node pkg="voice" name="xf_tts" type="xf_tts" output="screen" />
+
+</launch>
+
+  
